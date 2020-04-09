@@ -2,9 +2,9 @@
 
 ## 問A: Remaining Balls
 
-* 問題 => https://atcoder.jp/contests/abc154/tasks/abc154_a
+*問題 => https://atcoder.jp/contests/abc154/tasks/abc154_a
 
-* コード => https://github.com/showma0734/atcoder_beginner154/blob/master/A.rb
+*コード => https://github.com/showma0734/atcoder_beginner154/blob/master/A.rb
 
 ```
 def valid?(s, a, t, b, u)
@@ -32,9 +32,9 @@ end
 
 ## 問B: I miss you... 
 
-* 問題 => https://atcoder.jp/contests/abc154/tasks/abc154_b
+*問題 => https://atcoder.jp/contests/abc154/tasks/abc154_b
 
-* コード => https://github.com/showma0734/atcoder_beginner154/blob/master/B.rb
+*コード => https://github.com/showma0734/atcoder_beginner154/blob/master/B.rb
 
 ```
 def valid?(s)
@@ -54,9 +54,9 @@ end
 
 ## 問C: Distinct or Not
 
-* 問題 => https://atcoder.jp/contests/abc154/tasks/abc154_c
+*問題 => https://atcoder.jp/contests/abc154/tasks/abc154_c
 
-* コード =>  https://github.com/showma0734/atcoder_beginner154/blob/master/C.rb
+*コード =>  https://github.com/showma0734/atcoder_beginner154/blob/master/C.rb
 
 ```
 def valid?(n, *as)
